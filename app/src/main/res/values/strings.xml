@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sanchaita Library</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_almirahs">Almirahs</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_add_book">Add Book</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_clear_filters">Clear Filters</string>
+    <string name="action_import_csv">Import CSV</string>
+    <string name="action_export_csv">Export CSV</string>
+    <string name="action_export_backup">Full Backup (.zip)</string>
+    <string name="action_restore_backup">Restore Backup</string>
+    <string name="empty_library_title">Your Library Awaits</string>
+    <string name="empty_library_subtitle">Import your CSV catalogue (e.g. Sanchaita Library Original - Quiz(2).csv) or add your first book to begin.</string>
+    <string name="empty_search_title">No Matching Books</string>
+    <string name="empty_search_subtitle">Try a different keyword, partial word, author, ISBN, almirah, or shelf label.</string>
+    <string name="empty_almirah_title">No Almirahs Yet</string>
+    <string name="empty_almirah_subtitle">Create an almirah to organize your physical shelves and track where every book lives.</string>
+    <string name="theme_system">Follow System</string>
+    <string name="theme_dark">Dark Walnut</string>
+    <string name="theme_light">Warm Parchment</string>
+    <string name="offline_badge">100% Offline • Local Storage Only</string>
+</resources>
